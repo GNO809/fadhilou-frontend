@@ -1,0 +1,298 @@
+/* ==========================================
+   FADHILOU HIJAB — RESPONSIVE MOBILE FIRST
+   ========================================== */
+
+/* ===== NAVBAR MOBILE ===== */
+@media (max-width: 768px) {
+  .desktop-menu {
+    display: none !important;
+  }
+
+  .burger-btn {
+    display: flex !important;
+  }
+}
+
+/* ===== HOME PAGE MOBILE ===== */
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 40px 0 !important;
+    text-align: center;
+  }
+
+  .hero-section > div {
+    flex-direction: column !important;
+  }
+
+  .hero-image {
+    display: none !important;
+  }
+
+  .hero-title {
+    font-size: 32px !important;
+  }
+
+  .hero-buttons {
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  .hero-buttons a {
+    width: 100% !important;
+    justify-content: center !important;
+  }
+
+  .avantages-section > div {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 16px !important;
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 12px !important;
+  }
+
+  .featured-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 14px !important;
+  }
+
+  .promo-section h2 {
+    font-size: 24px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .featured-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .avantages-section > div {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ===== BOUTIQUE MOBILE ===== */
+@media (max-width: 768px) {
+  .boutique-layout {
+    flex-direction: column !important;
+  }
+
+  .boutique-sidebar {
+    display: none !important;
+  }
+
+  .boutique-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 12px !important;
+  }
+
+  .boutique-header h1 {
+    font-size: 28px !important;
+  }
+}
+
+@media (max-width: 400px) {
+  .boutique-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ===== PRODUIT MOBILE ===== */
+@media (max-width: 768px) {
+  .produit-grid {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+    padding: 20px !important;
+  }
+
+  .produit-image {
+    height: 320px !important;
+  }
+
+  .produit-title {
+    font-size: 22px !important;
+  }
+
+  .produit-price {
+    font-size: 24px !important;
+  }
+}
+
+/* ===== PANIER MOBILE ===== */
+@media (max-width: 768px) {
+  .panier-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .panier-recap {
+    position: relative !important;
+    top: auto !important;
+  }
+
+  .panier-item {
+    flex-wrap: wrap !important;
+  }
+}
+
+/* ===== CHECKOUT MOBILE ===== */
+@media (max-width: 768px) {
+  .checkout-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .checkout-recap {
+    position: relative !important;
+    top: auto !important;
+    order: -1 !important;
+  }
+
+  .etapes-container {
+    gap: 4px !important;
+  }
+
+  .etape-label {
+    font-size: 10px !important;
+  }
+}
+
+/* ===== COMMANDES MOBILE ===== */
+@media (max-width: 768px) {
+  .commande-card > div {
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+
+  .commande-total {
+    font-size: 16px !important;
+  }
+}
+
+/* ===== COMMANDE DETAIL MOBILE ===== */
+@media (max-width: 768px) {
+  .commande-detail-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .tracking-steps {
+    gap: 0 !important;
+  }
+
+  .tracking-label {
+    font-size: 10px !important;
+  }
+}
+
+/* ===== AUTH MOBILE ===== */
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 24px !important;
+    border-radius: 16px !important;
+  }
+
+  .auth-title {
+    font-size: 26px !important;
+  }
+}
+
+/* ===== ADMIN MOBILE ===== */
+@media (max-width: 768px) {
+  .admin-layout {
+    flex-direction: column !important;
+  }
+
+  .admin-sidebar {
+    width: 100% !important;
+    height: auto !important;
+    position: relative !important;
+    top: auto !important;
+  }
+
+  .admin-nav {
+    display: flex !important;
+    flex-direction: row !important;
+    overflow-x: auto !important;
+    padding: 8px !important;
+    gap: 4px !important;
+  }
+
+  .admin-nav button {
+    flex-shrink: 0 !important;
+    padding: 10px 14px !important;
+    font-size: 13px !important;
+  }
+
+  .admin-content {
+    padding: 16px !important;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .produit-form-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .admin-table {
+    font-size: 12px !important;
+  }
+
+  .admin-table th,
+  .admin-table td {
+    padding: 8px 6px !important;
+  }
+}
+
+/* ===== FOOTER MOBILE ===== */
+@media (max-width: 768px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 24px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ===== TOUCH FRIENDLY ===== */
+@media (max-width: 768px) {
+  button, a, input, select {
+    min-height: 44px !important;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    min-height: 48px !important;
+    font-size: 15px !important;
+  }
+}
+
+/* ===== SCROLL SMOOTH MOBILE ===== */
+@media (max-width: 768px) {
+  .scroll-top {
+    bottom: 16px !important;
+    right: 16px !important;
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  .toast-container {
+    bottom: 16px !important;
+    right: 16px !important;
+    left: 16px !important;
+  }
+
+  .toast {
+    min-width: unset !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+}
